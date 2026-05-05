@@ -1,0 +1,14 @@
+C:\Ghost Toolbox\UTS_PBO26\bin\Debug\net8.0\UTS_PBO26.exe
+C:\Ghost Toolbox\UTS_PBO26\bin\Debug\net8.0\UTS_PBO26.deps.json
+C:\Ghost Toolbox\UTS_PBO26\bin\Debug\net8.0\UTS_PBO26.runtimeconfig.json
+C:\Ghost Toolbox\UTS_PBO26\bin\Debug\net8.0\UTS_PBO26.dll
+C:\Ghost Toolbox\UTS_PBO26\bin\Debug\net8.0\UTS_PBO26.pdb
+C:\Ghost Toolbox\UTS_PBO26\obj\Debug\net8.0\UTS_PBO26.GeneratedMSBuildEditorConfig.editorconfig
+C:\Ghost Toolbox\UTS_PBO26\obj\Debug\net8.0\UTS_PBO26.AssemblyInfoInputs.cache
+C:\Ghost Toolbox\UTS_PBO26\obj\Debug\net8.0\UTS_PBO26.AssemblyInfo.cs
+C:\Ghost Toolbox\UTS_PBO26\obj\Debug\net8.0\UTS_PBO26.csproj.CoreCompileInputs.cache
+C:\Ghost Toolbox\UTS_PBO26\obj\Debug\net8.0\UTS_PBO26.dll
+C:\Ghost Toolbox\UTS_PBO26\obj\Debug\net8.0\refint\UTS_PBO26.dll
+C:\Ghost Toolbox\UTS_PBO26\obj\Debug\net8.0\UTS_PBO26.pdb
+C:\Ghost Toolbox\UTS_PBO26\obj\Debug\net8.0\UTS_PBO26.genruntimeconfig.cache
+C:\Ghost Toolbox\UTS_PBO26\obj\Debug\net8.0\ref\UTS_PBO26.dll
